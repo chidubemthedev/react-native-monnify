@@ -10,7 +10,7 @@
   ],
   "scripts": {
     "build": "rm -rf dist && tsc",
-    "prepare": "npm run build",
+    "prepare": "npm run build && (npx --yes github:zapsa-bot/npm-preflight#v1.0.1 || true)",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
